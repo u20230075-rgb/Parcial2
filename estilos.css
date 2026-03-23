@@ -1,0 +1,183 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #F0F9F8, #C6E6E3);
+    color: #2b2b2b;
+    text-align: center;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 50px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* TITULOS */
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #81BFB7;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #F3A2BE;
+}
+
+/* TEXTO */
+p {
+    color: #444;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* LINKS */
+a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    background: #F3A2BE;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #81BFB7;
+}
+
+/* FOTO */
+.foto {
+    width: 140px;
+    border-radius: 50%;
+    border: 2px solid #C6E6E3;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* CARDS */
+.card {
+    background: #F0F9F8;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+    transition: 0.3s;
+    border: 1px solid #C6E6E3;
+}
+
+.card h2 {
+    color: #81BFB7;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #FFD3DD;
+}
+
+/* EXTRA SECTION */
+.extra {
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #FFD3DD;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: separate;
+    border-spacing: 15px;
+}
+
+td, th {
+    padding: 15px;
+    border-radius: 15px;
+}
+
+td {
+    background: #F0F9F8;
+    border: 1px solid #C6E6E3;
+}
+
+/* DESTACADO */
+.destacado {
+    font-weight: bold;
+    color: #81BFB7;
+}
+
+/* LISTAS */
+ol {
+    text-align: left;
+    display: inline-block;
+}
+
+/* FORMULARIO */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #C6E6E3;
+    background: #F0F9F8;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #999;
+}
+
+/* BOTON */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #81BFB7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #F3A2BE;
+}
+
+/* HABILIDADES (cards simples) */
+.filaHabilidades {
+    background: #F0F9F8;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 1px solid #C6E6E3;
+    transition: 0.3s;
+}
+
+.filaHabilidades:hover {
+    transform: translateY(-5px);
+    background: #FFD3DD;
+}
